@@ -1,3 +1,9 @@
+官方网站：https://easyminehub.org/
+演示 demo：https://easyminehub.org/demo.html
+中文：https://github.com/easyminehub/easyminehub/blob/main/README_Zh.md
+下载：https://github.com/easyminehub/easyminehub/releases
+
+
 # Easy MineHub
 
 一个由你自己部署的强大的主机管理系统：网页管理（适配手机），主机跑普通的 Ubuntu 21+ / Windows 10 / 11，支持 NVIDIA 显卡和 CPU 挖矿。
