@@ -1,3 +1,11 @@
+Official Website:: https://easyminehub.org/
+
+Live Demo: https://easyminehub.org/demo.html
+
+中文: https://github.com/easyminehub/easyminehub/blob/main/README_Zh.md
+
+Download: https://github.com/easyminehub/easyminehub/releases
+
 # Easy MineHub
 
 A powerful, self-hosted rig management system: web management (mobile-friendly), rigs running standard Ubuntu 21+ / Windows 10 / 11, supporting NVIDIA GPU and CPU mining.
