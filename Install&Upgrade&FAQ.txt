@@ -1,7 +1,7 @@
 The server requires Linux (Ubuntu 24 recommended); the controller/host can be Windows or Linux
 
 One-click install/upgrade:
-	tar xzf easyminehub-server-1.2.0-linux-amd64.tar.gz && cd easyminehub-server-1.2.0-linux-amd64 && sudo bash install-server.sh
+	tar xzf easyminehub-server-<Actual version>-linux-amd64.tar.gz && cd easyminehub-server-<Actual version>-linux-amd64 && sudo bash install-server.sh
 
 After installation, open in your browser:
 	https://<your-server-public-IP>:8443
