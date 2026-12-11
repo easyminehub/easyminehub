@@ -1,6 +1,7 @@
 官方网站：https://easyminehub.org/
+
 演示 demo：https://easyminehub.org/demo.html
-中文：https://github.com/easyminehub/easyminehub/blob/main/README_Zh.md
+
 下载：https://github.com/easyminehub/easyminehub/releases
 
 
