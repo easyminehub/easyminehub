@@ -1,7 +1,7 @@
 服务器需linux(建议ubuntu24)，总控机/主机可以是windows或linux
 
 一键安装/升级：
-	tar xzf easyminehub-server-1.2.0-linux-amd64.tar.gz && cd easyminehub-server-1.2.0-linux-amd64 && sudo bash install-server.sh
+	tar xzf easyminehub-server-修改此处版本号-linux-amd64.tar.gz && cd easyminehub-server-修改此处版本号-linux-amd64 && sudo bash install-server.sh
 
 安装完成后浏览器打开：
 	https://你的服务器公网IP:8443
