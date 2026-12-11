@@ -1,0 +1,24 @@
+The server requires Linux (Ubuntu 24 recommended); the controller/host can be Windows or Linux
+
+One-click install/upgrade:
+	tar xzf easyminehub-server-1.2.0-linux-amd64.tar.gz && cd easyminehub-server-1.2.0-linux-amd64 && sudo bash install-server.sh
+
+After installation, open in your browser:
+	https://<your-server-public-IP>:8443
+
+
+FAQ:
+1. To generate a new admin password, run on the server:
+	sudo minehub-server passwd -user admin
+
+2. Custom password:
+	After logging in, you can set a custom password in the user panel
+
+3. You can install the server and controller on the same host: (when the local server has a public IP)
+	Install the server first, then run the "Install Controller" command on the same machine.
+Note the following:
+	• When the public IP is on the router (the router forwards port 8443 to this machine), accessing its own public IP from the machine requires the router to support NAT loopback; otherwise, the controller cannot connect. Replace https://<public-IP>:8443 in the command with https://127.0.0.1:8443, and append --server https://127.0.0.1:8443 to the end of the command. The connection verifies the certificate fingerprint rather than the address, so it is equally secure; the controller's IP will be displayed as 127.0.0.1 on the web page.
+	• When the public IP is configured directly on this machine's network interface, ports 9443/9444/3333-3399 allowed by ufw are also open to the public internet. Joining a host requires a LAN key, but the mining pool proxy ports could be used as a relay by others. It is recommended to allow them only for the LAN, for example: sudo ufw delete allow 3333:3399/tcp && sudo ufw allow from 192.168.1.0/24 to any port 3333:3399 proto tcp (same applies to 9443/tcp and 9444/udp)
+
+4. A miner can be used as the controller: (choose a stable machine)
+	The controller itself can act as a miner. All hosts on the LAN connect only to the controller, which communicates with the server
